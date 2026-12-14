@@ -1,0 +1,8 @@
+{
+    "workbench.editor.showTabs": "multiple",
+    "workbench.statusBar.visible": true,
+    "windhawk.editedModId": "hide-home-gallery-explorer",
+    "windhawk.editedModWasModified": false,
+    "git.enabled": true,
+    "workbench.activityBar.location": "hidden"
+}
